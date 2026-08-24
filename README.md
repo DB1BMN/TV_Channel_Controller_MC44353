@@ -9,7 +9,7 @@ The project focuses on three things:
 - deterministic RF/PLL programming and diagnostics;
 - a human-friendly UI using two buttons, an SH1106 OLED and a serial terminal.
 
-Current firmware: **V5.2A**.
+Current firmware: **[V5.2A](firmware/V5_2A)**.
 
 ## 🤖 AI Disclosure
 This repository features code heavily generated using ChatGPT (OpenAI).
